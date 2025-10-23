@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Navbar {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(10, 10, 300, 0.7);
+}
+
+body {
+    max-width: 1320px;
+    margin: auto;
+}
+
+.SectionDeactive {
+    border: 1px solid blue;
+    padding: 5px 15px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+.SectionActive {
+    border: 1px solid darkblue;
+    padding: 5px 15px;
+    border-radius: 10px;
+    background-color: darkblue;
+    color: white;
+    cursor: pointer;
+}
+
+#root {
+    background-image: url(../data/Main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.MainPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 48px;
+    text-wrap: wrap;
+    text-align: center;
+    color: darkblue;
+}
+
+.List {
+    border: 1px solid black;
+    background-color: white;
+    display: flex;
+    width: 80%;
+    margin: auto;
+
+    table {
+        width: 100%;
+    }
+    
+    td {
+        border: 1px solid black;
+        text-align: center;
+    }
+}

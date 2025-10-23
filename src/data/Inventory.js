@@ -1,0 +1,22 @@
+export const Inventory = [
+  {"Location": "101.10.1.1", "SKUCode": "SKU-001", "SKUName": "iPhone 15 Pro Max 256GB", "Totalqty": 30, "Orderedqty": 5, "Availableqty": 25},
+  {"Location": "101.10.1.2", "SKUCode": "SKU-002", "SKUName": "Samsung Galaxy S24 Ultra", "Totalqty": 22, "Orderedqty": 4, "Availableqty": 18},
+  {"Location": "101.10.1.3", "SKUCode": "SKU-003", "SKUName": "Apple Watch Series 9", "Totalqty": 40, "Orderedqty": 8, "Availableqty": 32},
+  {"Location": "101.10.1.4", "SKUCode": "SKU-004", "SKUName": "AirPods Pro 2", "Totalqty": 50, "Orderedqty": 6, "Availableqty": 44},
+  {"Location": "101.10.1.5", "SKUCode": "SKU-005", "SKUName": "Xiaomi Power Bank 20000mAh", "Totalqty": 70, "Orderedqty": 10, "Availableqty": 60},
+  {"Location": "101.10.1.6", "SKUCode": "SKU-006", "SKUName": "MacBook Air M3 13.6", "Totalqty": 15, "Orderedqty": 5, "Availableqty": 10},
+  {"Location": "101.10.1.7", "SKUCode": "SKU-007", "SKUName": "Logitech MX Master 3 Mouse", "Totalqty": 48, "Orderedqty": 8, "Availableqty": 40},
+  {"Location": "101.10.1.8", "SKUCode": "SKU-008", "SKUName": "Dell USB-C Docking Station", "Totalqty": 33, "Orderedqty": 6, "Availableqty": 27},
+  {"Location": "101.10.1.9", "SKUCode": "SKU-009", "SKUName": "HP LaserJet Printer 107a", "Totalqty": 10, "Orderedqty": 2, "Availableqty": 8},
+  {"Location": "101.10.1.10", "SKUCode": "SKU-010", "SKUName": "Acer 27 Monitor", "Totalqty": 15, "Orderedqty": 3, "Availableqty": 12},
+  {"Location": "101.10.2.1", "SKUCode": "SKU-011", "SKUName": "Sandisk 1TB Portable SSD", "Totalqty": 40, "Orderedqty": 5, "Availableqty": 35},
+  {"Location": "101.10.2.2", "SKUCode": "SKU-012", "SKUName": "Sony WH-1000XM5 Headphones", "Totalqty": 27, "Orderedqty": 5, "Availableqty": 22},
+  {"Location": "101.10.2.3", "SKUCode": "SKU-013", "SKUName": "Canon EOS R50 Camera", "Totalqty": 18, "Orderedqty": 4, "Availableqty": 14},
+  {"Location": "101.10.2.4", "SKUCode": "SKU-014", "SKUName": "Seagate 2TB External HDD", "Totalqty": 35, "Orderedqty": 7, "Availableqty": 28},
+  {"Location": "101.10.2.5", "SKUCode": "SKU-015", "SKUName": "Apple Magic Keyboard", "Totalqty": 45, "Orderedqty": 8, "Availableqty": 37},
+  {"Location": "101.10.2.6", "SKUCode": "SKU-001", "SKUName": "iPhone 15 Pro Max 256GB", "Totalqty": 20, "Orderedqty": 4, "Availableqty": 16},
+  {"Location": "101.10.2.7", "SKUCode": "SKU-003", "SKUName": "Apple Watch Series 9", "Totalqty": 35, "Orderedqty": 5, "Availableqty": 30},
+  {"Location": "101.10.2.8", "SKUCode": "SKU-005", "SKUName": "Xiaomi Power Bank 20000mAh", "Totalqty": 50, "Orderedqty": 9, "Availableqty": 41},
+  {"Location": "101.10.2.9", "SKUCode": "SKU-007", "SKUName": "Logitech MX Master 3 Mouse", "Totalqty": 33, "Orderedqty": 8, "Availableqty": 25},
+  {"Location": "101.10.2.10", "SKUCode": "SKU-010", "SKUName": "Acer 27 Monitor", "Totalqty": 24, "Orderedqty": 5, "Availableqty": 19}
+]
